@@ -29,7 +29,7 @@ public class metodos {
             System.out.println("Si desea agregar mas clientes ingrese 1 de lo contrario 2");
             int opt = sc.nextInt();
 
-            if (opt > 1) {
+            if (opt == 2 ) {
                 bandera = false;
             }
         }
@@ -47,7 +47,7 @@ public class metodos {
         return c;
      }
 
-     public void Mostar(Queue<Cliente> c, Queue<Cliente> aten) {
+     public void Mostrar(Queue<Cliente> c, Queue<Cliente> aten) {
 
         System.out.println("Clientes en espera");
         for (Cliente o : c) {
@@ -90,13 +90,13 @@ public class metodos {
             System.out.println("No hay clientes en espera");
         } else {
             for (Cliente o : c) {
-                if (!o.isEstado()) {
                     System.out.println("ID: " + o.getID());
                     System.out.println("Nombre: " + o.getNombre());
                     System.out.println("Consulta: " + o.getTiposervicio());
                     System.out.println("Hora: " + o.getHora());
                     System.out.println();
-                }
+                
+
             }
         }
     }

@@ -29,9 +29,12 @@ public class menu {
                 case 3:
                     m.Mostrar(pila);
                     break;
-                default:
-                    System.out.println("chao no vuelva");
+                case 4:
+                    System.out.println("Hasta luego");
                     bandera = false;
+                    break;    
+                default:
+                    System.out.println("Opcion no implementada");
             }
         }
     }

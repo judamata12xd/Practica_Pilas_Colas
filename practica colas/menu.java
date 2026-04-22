@@ -27,7 +27,7 @@ public class menu {
                     Cola = m.Llenar(Cola);
                     break;
                 case 2:
-                    m.Mostar(Cola, Atendidos);
+                    m.Mostrar(Cola, Atendidos);
                     break;
                 case 3:
                     Cola = m.Atender(Cola, Atendidos);
